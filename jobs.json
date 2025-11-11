@@ -1,0 +1,65 @@
+[
+    {
+        "id": "0390c62f-2164-433a-ab28-43b5967726bc",
+        "name": "send_email",
+        "args": {
+            "args": [
+                "to=focusedparwa@gmail.com"
+            ]
+        },
+        "status": "COMPLETED",
+        "retries": 0,
+        "max_retries": 3,
+        "created_at": 1762880355.0824816
+    },
+    {
+        "id": "d541839e-af62-4733-a36b-88492b890060",
+        "name": "send_email",
+        "args": {
+            "args": [
+                "to=parwafocused@gmail.com"
+            ]
+        },
+        "status": "COMPLETED",
+        "retries": 0,
+        "max_retries": 3,
+        "created_at": 1762880451.4329562
+    },
+    {
+        "id": "83e996d3-c2a7-415d-93ea-75450a98b972",
+        "name": "fail_job",
+        "args": {
+            "args": null
+        },
+        "status": "IN_PROGRESS",
+        "retries": 0,
+        "max_retries": 3,
+        "created_at": 1762880531.2757335
+    },
+    {
+        "id": "6d931d8e-14e2-4747-a56d-923485a56a6e",
+        "name": "send_email",
+        "args": {
+            "args": [
+                "to=parwafocused@gmail.com"
+            ]
+        },
+        "status": "COMPLETED",
+        "retries": 0,
+        "max_retries": 3,
+        "created_at": 1762880618.1462033
+    },
+    {
+        "id": "01cb8895-88b8-4cff-bc06-b2a8d3efa91b",
+        "name": "send_email",
+        "args": {
+            "args": [
+                "to=parwafocused@gmail.com"
+            ]
+        },
+        "status": "COMPLETED",
+        "retries": 0,
+        "max_retries": 3,
+        "created_at": 1762880734.1039987
+    }
+]
